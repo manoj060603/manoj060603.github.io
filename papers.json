@@ -41,7 +41,12 @@
     ],
     "summary": "",
     "featured": false,
-    "links": []
+    "links": [
+      {
+        "label": "Author’s accepted manuscript (PDF)",
+        "url": "https://manoj060603.github.io/assets/papers/aaai-2027-deviation-sufficient-information.pdf"
+      }
+    ]
   },
   {
     "authors": [
@@ -59,7 +64,12 @@
     ],
     "summary": "",
     "featured": false,
-    "links": []
+    "links": [
+      {
+        "label": "Author’s accepted manuscript (PDF)",
+        "url": "https://manoj060603.github.io/assets/papers/aaai-2027-locality-barrier.pdf"
+      }
+    ]
   },
   {
     "authors": [
