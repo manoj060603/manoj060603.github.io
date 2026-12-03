@@ -27,6 +27,42 @@
   },
   {
     "authors": [
+      "Manoj Saravanan"
+    ],
+    "title": "Deviation-Sufficient Information: Off-Path Rationality and the Zero-Radius Barrier in Safe Dynamic Games",
+    "venue": "AAAI 2027, AI Alignment Track (accepted)",
+    "award": "",
+    "group": "conference",
+    "id": "publication-24",
+    "year": 2027,
+    "equalContribution": false,
+    "categories": [
+      "games"
+    ],
+    "summary": "",
+    "featured": false,
+    "links": []
+  },
+  {
+    "authors": [
+      "Manoj Saravanan"
+    ],
+    "title": "The Locality Barrier in Scalable Oversight: Exact Decision Deficiency and Capability-Induced Collapse in Reinforcement Learning",
+    "venue": "AAAI 2027, AI Alignment Track (accepted)",
+    "award": "",
+    "group": "conference",
+    "id": "publication-23",
+    "year": 2027,
+    "equalContribution": false,
+    "categories": [
+      "rl"
+    ],
+    "summary": "",
+    "featured": false,
+    "links": []
+  },
+  {
+    "authors": [
       "Rohit Kumar Salla",
       "Manoj Saravanan",
       "Shrikar Reddy Kota"

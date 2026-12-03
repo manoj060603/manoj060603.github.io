@@ -3,6 +3,7 @@
 const papers = [...document.querySelectorAll("[data-paper]")];
 const groups = [...document.querySelectorAll("[data-publication-group]")];
 const count = document.getElementById("paper-count");
+const allPapersLabel = count.textContent;
 const filters = [...document.querySelectorAll("[data-filter]")];
 
 function applyFilter(value) {
@@ -18,7 +19,7 @@ function applyFilter(value) {
     button.setAttribute("aria-pressed", String(button.dataset.filter === value));
   });
   count.textContent = value === "all"
-    ? "22 papers · 9 conference and journal papers · 13 workshop papers and posters"
+    ? allPapersLabel
     : `${visible} of ${papers.length} papers shown`;
 }
 
